@@ -1,0 +1,16 @@
+# 데이터 처리
+pandas
+numpy
+
+# 모델링 및 통계
+scikit-learn
+
+# 시각화 및 해석
+matplotlib
+seaborn
+shap
+
+# 웹 크롤링 (재현용)
+selenium
+webdriver-manager
+beautifulsoup4

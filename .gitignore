@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Environments (Private API keys or local settings)
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# WebDriver Executables
+chromedriver
+chromedriver.exe
+chromedriver.log
+LICENSE.chromedriver
+
+# MacOS specific
+chromedriver_mac64/
+chromedriver_mac_arm64/
+
+# Linux specific
+chromedriver_linux64/
